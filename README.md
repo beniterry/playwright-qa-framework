@@ -1,3 +1,3 @@
 # playwright-qa-framework
 
-# Test
+# Pytest
